@@ -9,6 +9,9 @@ Identidade visual: Amarelo 99 (`#FFC700`) como cor de ação, com a base
 minimalista e de alto contraste da Uber (preto `#121212`, superfícies
 `#1E1E1E`, bordas `#2C2C2C`).
 
+Os mesmos tokens (cores, espaçamentos e bordas) e componentes estão no
+Figma como variáveis e componentes: [FINDRIVE — UI/UX](https://www.figma.com/design/bsB96Qm9utthAQBjzQJXAl).
+
 ## Como usar em outro projeto
 
 No `pubspec.yaml` do app:
