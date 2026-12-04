@@ -136,9 +136,8 @@ class TokensPage extends StatelessWidget {
             children: [
               for (final (name, radius) in const [
                 ('sm (6px)', AppRadius.smAll),
-                ('md (12px)', AppRadius.mdAll),
+                ('md (10px)', AppRadius.mdAll),
                 ('lg (16px)', AppRadius.lgAll),
-                ('xl (24px)', AppRadius.xlAll),
                 ('pill (999px)', AppRadius.pillAll),
               ])
                 Column(
